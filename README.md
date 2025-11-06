@@ -1,6 +1,6 @@
 # Proyecto de Base de Datos: Palabras Clave de Artes
 
-Este repositorio contiene un scr9ipt SQL para crear y poblar una base de datos en PostgreSQL con palabras clave relacionadas con el tema "Artes".
+Este repositorio contiene un script SQL para crear y poblar una base de datos en PostgreSQL con palabras clave relacionadas con el tema "Artes".
 
 ## Contenido del Repositorio
 
